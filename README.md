@@ -145,5 +145,5 @@
 
 ### 5. 검증 및 예외 처리 (`Validator.class`)
 
-- [ ] 로또 룰에 대한 검증은 각 클래스(Lotto, WinningLotto)에서 하고 밸리데이터에서는 인풋뷰의 입력값에 대한 검증을 한다.
-- [ ] 잘못된 값 입력 시 `IllegalArgumentException`을 발생시키고, `[ERROR]` 메시지를 출력 후 다시 입력받는다.
+- [x] 로또 룰에 대한 검증은 각 클래스(Lotto, WinningLotto)에서 하고 밸리데이터에서는 인풋뷰의 입력값에 대한 검증을 한다.
+- [x] 잘못된 값 입력 시 `IllegalArgumentException`을 발생시키고, `[ERROR]` 메시지를 출력 후 다시 입력받는다.
